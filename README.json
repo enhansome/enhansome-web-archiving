@@ -174,11 +174,11 @@
                 "id": 90356372,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:58:07Z",
+                "last_commit": "2026-11-30T11:18:21Z",
                 "open_issues": 153,
                 "owner": "ArchiveBox",
                 "repo": "ArchiveBox",
-                "stars": 29120,
+                "stars": 29129,
                 "topics": [
                   "archivebox",
                   "backups",
@@ -216,11 +216,11 @@
                 "id": 906022,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T02:42:17Z",
+                "last_commit": "2026-11-30T01:24:18Z",
                 "open_issues": 73,
                 "owner": "gildas-lormeau",
                 "repo": "SingleFile",
-                "stars": 23031,
+                "stars": 23042,
                 "topics": [
                   "annotations",
                   "archive",
@@ -260,7 +260,7 @@
                 "open_issues": 48,
                 "owner": "Y2Z",
                 "repo": "monolith",
-                "stars": 15622,
+                "stars": 15627,
                 "topics": [
                   "come-and-take-it",
                   "e-hoarding",
@@ -290,7 +290,7 @@
                 "open_issues": 1,
                 "owner": "DO-SAY-GO",
                 "repo": "tdf",
-                "stars": 3907,
+                "stars": 3906,
                 "topics": [
                   "archive",
                   "archiver",
@@ -398,7 +398,7 @@
                 "open_issues": 65,
                 "owner": "wabarc",
                 "repo": "wayback",
-                "stars": 2264,
+                "stars": 2265,
                 "topics": [
                   "archive",
                   "har",
@@ -488,7 +488,7 @@
                 "open_issues": 153,
                 "owner": "webrecorder",
                 "repo": "browsertrix-crawler",
-                "stars": 1204,
+                "stars": 1205,
                 "topics": [
                   "crawler",
                   "crawling",
@@ -513,7 +513,7 @@
                 "id": 329880580,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:19:45Z",
+                "last_commit": "2026-11-30T06:13:47Z",
                 "open_issues": 8,
                 "owner": "bellingcat",
                 "repo": "auto-archiver",
@@ -1027,11 +1027,11 @@
                 "id": 15037172,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T08:22:02Z",
-                "open_issues": 186,
+                "last_commit": "2026-11-30T07:47:44Z",
+                "open_issues": 187,
                 "owner": "webrecorder",
                 "repo": "pywb",
-                "stars": 1719,
+                "stars": 1720,
                 "topics": [
                   "python",
                   "pywb",
@@ -1581,7 +1581,7 @@
                 "open_issues": 171,
                 "owner": "WikiTeam",
                 "repo": "wikiteam",
-                "stars": 877,
+                "stars": 878,
                 "topics": [
                   "archive-wikis",
                   "backup",
@@ -2028,7 +2028,7 @@
                 "open_issues": 64,
                 "owner": "webrecorder",
                 "repo": "warcio",
-                "stars": 486,
+                "stars": 487,
                 "topics": [
                   "python",
                   "pywb",
@@ -2545,7 +2545,7 @@
                 "open_issues": 761,
                 "owner": "flameshot-org",
                 "repo": "flameshot",
-                "stars": 31755,
+                "stars": 31770,
                 "topics": [
                   "capture",
                   "cross-platform",
@@ -2640,11 +2640,11 @@
                 "id": 90356372,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:58:07Z",
+                "last_commit": "2026-11-30T11:18:21Z",
                 "open_issues": 153,
                 "owner": "ArchiveBox",
                 "repo": "ArchiveBox",
-                "stars": 29120,
+                "stars": 29129,
                 "topics": [
                   "archivebox",
                   "backups",
@@ -2726,7 +2726,7 @@
                 "open_issues": 338,
                 "owner": "webrecorder",
                 "repo": "browsertrix",
-                "stars": 503,
+                "stars": 504,
                 "topics": [
                   "archiving",
                   "cloud",
@@ -2787,7 +2787,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:55:53.255Z",
+    "last_updated": "2026-11-30T12:13:13.775Z",
     "original_repository_info": {
       "archived": false,
       "description": "An Awesome List for getting started with web archiving",
